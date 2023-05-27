@@ -9,5 +9,3 @@
 # Requisitos para utilizar nossa plataforma:
 - [NodeJS](https://nodejs.org/en)
 - [Yarn](https://yarnpkg.com/)
-
-> código
